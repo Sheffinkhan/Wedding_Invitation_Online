@@ -1,0 +1,116 @@
+{
+  "couple": {
+    "groom": "Sahal Siyad",
+    "bride": "Sahadiya Salam",
+    "joiner": "weds",
+    "brideFirst": true
+  },
+  "cover": {
+    "bismillah": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+    "label": "Wedding Invitation",
+    "dateText": "",
+    "button": "Open Invitation",
+    "image": ""
+  },
+  "events": [
+    {
+      "title": "Nikkah & Wedding Ceremony",
+      "date": "2027-01-03",
+      "start": "11:30",
+      "end": "",
+      "note": "25 Rajab 1448",
+      "venue": "",
+      "mapsUrl": ""
+    }
+  ],
+  "intro": {
+    "heading": "The Wedding of",
+    "message": "",
+    "verseArabic": "وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً",
+    "verseTranslation": "And among His signs is that He created for you spouses from among yourselves, so that you may find tranquillity in them, and He placed between you love and mercy.",
+    "verseReference": "Surah Ar-Rum 30:21",
+    "image": ""
+  },
+  "countdown": {
+    "heading": "Counting the days",
+    "startedMessage": "Alhamdulillah, the celebration has begun.",
+    "endedMessage": "Alhamdulillah. Thank you for celebrating with us."
+  },
+  "invitation": {
+    "heading": "Wedding Invitation",
+    "hosts": "",
+    "hostsAddress": "",
+    "message": "With the blessings of Almighty Allah,\nTogether with their families,\nrequest the pleasure of your gracious presence and blessings at the wedding ceremony of",
+    "groomDetails": "Son of\nSiyad K A & Haseena Siyad\nKavanad House, Vazhakkala P.O.,\nKakkanad.",
+    "brideDetails": "Daughter of\nTM Salam & Sumayya Salam\nThattuparambil House, Cheruvattoor P.O.,\nKothamangalam."
+  },
+  "venue": {
+    "heading": "Venue",
+    "name": "Parappattu Convention Centre",
+    "address": "Paipra, Muvattupuzha",
+    "directions": "",
+    "mapsUrl": "https://maps.app.goo.gl/JSFtdxYx7cQzWyFV8",
+    "image": "",
+    "showQr": true,
+    "qrLabel": "Scan for location"
+  },
+  "blessing": {
+    "heading": "A Prayer for the Couple",
+    "arabic": "بَارَكَ اللَّهُ لَكَ، وَبَارَكَ عَلَيْكَ، وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
+    "translation": "May Allah bless you, shower His blessings upon you, and unite you both in goodness.",
+    "reference": "Sunan Abi Dawud 2130"
+  },
+  "wishes": {
+    "heading": "Wishes & Duas",
+    "intro": "Leave a dua or a few kind words for the couple.",
+    "likes": true,
+    "requireApproval": false
+  },
+  "closing": {
+    "message": "Your gracious presence and prayers will make our special day even more memorable.",
+    "signoff": "With love and regards,",
+    "signedBy": "The Families",
+    "image": "",
+    "footer": ""
+  },
+  "music": {
+    "url": "",
+    "title": ""
+  },
+  "labels": {
+    "songHeading": "Our Song",
+    "eventsHeading": "Save the Date",
+    "viewLocation": "View Location",
+    "addToCalendar": "Add to Calendar",
+    "directions": "Get Directions",
+    "sendWishes": "Send Wishes",
+    "share": "Share Invitation",
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Minutes",
+    "seconds": "Seconds"
+  },
+  "theme": {
+    "design": "royal",
+    "navy": "#0e1b3d",
+    "ivory": "#fbf7ef",
+    "mist": "#d6e2ee",
+    "gold": "#c6a46a"
+  },
+  "sections": {
+    "intro": true,
+    "countdown": true,
+    "invitation": true,
+    "events": true,
+    "venue": true,
+    "blessing": true,
+    "wishes": true,
+    "closing": true
+  },
+  "site": {
+    "title": "Sahadiya Salam & Sahal Siyad · Wedding Invitation",
+    "description": "Nikkah & Wedding Ceremony · Sunday, 3 January 2027, 11:30 AM · Parappattu Convention Centre, Muvattupuzha",
+    "shareImage": "",
+    "utcOffset": "+05:30"
+  }
+}
